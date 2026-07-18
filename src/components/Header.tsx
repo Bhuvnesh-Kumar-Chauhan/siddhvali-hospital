@@ -94,6 +94,25 @@ export default function Header() {
               </svg>
             )}
           </button>
+          <div className="desktop-nav-hover">
+            <button className="btn btn-secondary desktop-menu-trigger">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+              Menu
+            </button>
+            <div className="desktop-dropdown">
+              {navItems.map(item => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`desktop-dropdown-link${isActive(item.href) ? ' active' : ''}`}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
           <Link className="btn btn-secondary nav-cta" href="/contact#appointment-block">Book Appointment</Link>
           <Link className="btn btn-danger nav-cta" href="/emergency">Emergency Call</Link>
           <button
