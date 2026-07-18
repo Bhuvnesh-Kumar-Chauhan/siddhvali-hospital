@@ -27,7 +27,7 @@ export default function ContactPage() {
             </article>
             <article className="contact-card">
               <h3>Phone Number</h3>
-              <p>+91-00000-00000 (Placeholder)</p>
+              <p>+91-9837069941 (Placeholder)</p>
             </article>
             <article className="contact-card">
               <h3>Email</h3>
