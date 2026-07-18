@@ -31,8 +31,8 @@ export default function HomePage() {
               </Link>
             </div>
             <div className="hero-grid-meta">
-              <div className="mini-metric"><strong>24×7</strong><span data-lang="en">Emergency, ICU and pharmacy support</span><span data-lang="hi">इमरजेंसी, आईसीयू और फार्मेसी सपोर्ट</span></div>
-              <div className="mini-metric"><strong>15+</strong><span data-lang="en">Placeholder specialists across key departments</span><span data-lang="hi">मुख्य विभागों में प्लेसहोल्डर विशेषज्ञ</span></div>
+              <div className="mini-metric"><strong>24×7</strong><span data-lang="en">Emergency, ICU,and NICU</span><span data-lang="hi">इमरजेंसी, आईसीयू और एनआईसीयू</span></div>
+              <div className="mini-metric"><strong>24×7</strong><span data-lang="en">Pharmacy Support</span><span data-lang="hi">फार्मेसी सपोर्ट</span></div>
             </div>
           </div>
           <div className="grid" data-reveal>

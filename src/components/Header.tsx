@@ -79,8 +79,8 @@ export default function Header() {
           ))}
         </nav>
         <div className="nav-actions">
-          <button className="lang-toggle" onClick={toggleLang} aria-label={`Switch language to ${lang === 'hi' ? 'English' : 'Hindi'}`}>
-            {lang === 'hi' ? 'हिंदी' : 'English'}
+          <button className="lang-toggle" onClick={toggleLang} aria-label={`Switch language to ${lang === 'hi' ? 'EN' : 'Hindi'}`}>
+            {lang === 'hi' ? 'हिंदी' : 'EN'}
           </button>
           <button className="icon-btn" onClick={toggleTheme} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}>
             {theme === 'dark' ? (
