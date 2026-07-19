@@ -43,14 +43,6 @@ export default function HomePage() {
                 <span className="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2" /></svg> Rapid Triage</span>
               </div>
             </article>
-            <aside className="floating-badge">
-              <div className="lang-block">
-                <strong data-lang="en">Patient-first experience</strong>
-                <strong data-lang="hi">पेशेंट-फर्स्ट अनुभव</strong>
-                <p data-lang="en">Premium reception, clear workflows, and confidence-building care journeys are highlighted here as conversion-focused placeholder messaging.</p>
-                <p data-lang="hi">प्रीमियम रिसेप्शन, स्पष्ट प्रक्रियाएँ और भरोसा बढ़ाने वाली केयर जर्नी यहाँ कन्वर्ज़न-फोकस्ड प्लेसहोल्डर मैसेजिंग के रूप में दिखाई गई हैं।</p>
-              </div>
-            </aside>
           </div>
         </div>
       </section>
@@ -102,10 +94,10 @@ export default function HomePage() {
           <div className="section-head" data-reveal>
             <span className="eyebrow">Why Choose Siddhbali</span>
             <div className="lang-block">
-              <h2 data-lang="en">A clean, trustworthy and conversion-focused care experience</h2>
-              <h2 data-lang="hi">साफ, भरोसेमंद और कन्वर्ज़न-फोकस्ड केयर अनुभव</h2>
-              <p data-lang="en">The section below is written as realistic premium hospital content so the website is presentation-ready from day one.</p>
-              <p data-lang="hi">नीचे का सेक्शन प्रीमियम हॉस्पिटल स्टाइल में लिखा गया है ताकि वेबसाइट पहले दिन से ही प्रेज़ेंटेशन-रेडी लगे।</p>
+              <h2 data-lang="en">Compassionate Healthcare with Clinical Excellence</h2>
+              <h2 data-lang="hi">क्लिनिकल एक्सेलरेंस के साथ प्रेमीय हेल्थकेयर</h2>
+              <p data-lang="en">Siddhbali Hospital is committed to delivering quality healthcare through experienced medical professionals, modern facilities, and patient-centric care. From emergency services to specialized treatments, we ensure every patient receives timely, safe, and compassionate medical attention.</p>
+              <p data-lang="hi">सिद्धभाली हॉस्पिटल गुणवत्तामय हेल्थकेयर प्रदान करने के लिए निर्धारित है, अनुभवी चिकित्सा प्रतियोगी, आधुनिक सुविधाओं और पेशेंट-सेंट्रिक देखभाल के साथ। इमरजेंसी सेवाओं से विशेषज्ञता तक, हम सुनिश्चित करते हैं कि प्रत्येक मरीज़ को समय पर, सुरक्षित और प्रेमीय चिकित्सा ध्यान प्रदान किया जाए।</p>
             </div>
           </div>
           <div className="why-grid">
@@ -135,24 +127,20 @@ export default function HomePage() {
           <div className="section-head" data-reveal>
             <span className="eyebrow">Hospital Statistics</span>
             <div className="lang-block">
-              <h2 data-lang="en">Project brief numbers brought to life</h2>
-              <h2 data-lang="hi">प्रोजेक्ट ब्रीफ के आंकड़ों को प्रीमियम तरीके से दिखाया गया है</h2>
-              <p data-lang="en">These values are placeholders from your brief and can be updated later with real hospital data.</p>
-              <p data-lang="hi">ये आंकड़े आपके ब्रीफ के प्लेसहोल्डर हैं, जिन्हें बाद में वास्तविक हॉस्पिटल डेटा से बदला जा सकता है।</p>
+              <h2 data-lang="en">Our Impact</h2>
+              <h2 data-lang="hi">हमारा प्रभाव</h2>
+              <p data-lang="en">These statistics represent the positive impact we have on our community.</p>
+              <p data-lang="hi">ये आंकड़े हमारे समुदाय पर नकारात्मक प्रभाव को दर्शाते हैं।</p>
             </div>
           </div>
           <div className="stats-grid">
             <article className="stat-card" data-reveal>
-              <AnimatedCounter target={10000} suffix="+" />
+              <AnimatedCounter target={25000} suffix="+" />
               <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="8.5" cy="7" r="4" /><line x1="20" y1="8" x2="20" y2="14" /><line x1="23" y1="11" x2="17" y2="11" /></svg> Patients Served</span>
             </article>
             <article className="stat-card" data-reveal>
               <AnimatedCounter target={25} suffix="+" />
               <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M2 4v16" /><path d="M2 8h18a2 2 0 0 1 2 2v10" /><path d="M2 17h20" /><path d="M6 8v9" /></svg> Beds</span>
-            </article>
-            <article className="stat-card" data-reveal>
-              <AnimatedCounter target={15} suffix="+" />
-              <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg> Specialists</span>
             </article>
             <article className="stat-card" data-reveal>
               <AnimatedCounter target={24} suffix="×7" />
@@ -164,12 +152,12 @@ export default function HomePage() {
       <section className="section">
         <div className="container">
           <div className="section-head" data-reveal>
-            <span className="eyebrow">Featured Doctors</span>
+            <span className="eyebrow">Doctors</span>
             <div className="lang-block">
-              <h2 data-lang="en">Highlighting specialists and complete doctor cards</h2>
-              <h2 data-lang="hi">विशेषज्ञों और पूरी डॉक्टर कार्ड प्रस्तुति को हाइलाइट किया गया है</h2>
-              <p data-lang="en">All doctor details not supplied are intentionally shown as premium placeholders for future replacement.</p>
-              <p data-lang="hi">जो डॉक्टर डिटेल्स उपलब्ध नहीं हैं, उन्हें आगे बदलने योग्य प्रीमियम प्लेसहोल्डर के रूप में दिखाया गया है।</p>
+              <h2 data-lang="en">Our Specialists</h2>
+              <h2 data-lang="hi">हमारे विशेषज्ञ</h2>
+              <p data-lang="en">Meet our team of dedicated specialists</p>
+              <p data-lang="hi">हमारे समर्पित विशेषज्ञों से मिलें</p>
             </div>
           </div>
           <div className="doctors-grid">
@@ -177,27 +165,15 @@ export default function HomePage() {
               <div className="doctor-photo"><img src="dr-puneet-bansal.jpeg" alt="Dr Puneet Bansal placeholder" width={600} height={520} loading="lazy" /></div>
               <h3>Dr. Puneet Bansal</h3>
               <p>General Surgeon</p>
-              <span className="pill">Qualification Placeholder</span>
-              <span className="pill">Experience Placeholder</span>
+              <span className="pill">MBBS MS</span>
+              <span className="pill">20+ Years Experience</span>
             </article>
             <article className="doctor-card" data-reveal>
               <div className="doctor-photo"><img src="dr-shweta-bansal.jpeg" alt="Dr Shweta Bansal placeholder" width={600} height={520} loading="lazy" /></div>
               <h3>Dr. Shweta Bansal</h3>
               <p>Dental Surgeon</p>
-              <span className="pill">Qualification Placeholder</span>
-              <span className="pill">Experience Placeholder</span>
-            </article>
-            <article className="doctor-card" data-reveal>
-              <div className="doctor-photo"><img src="https://picsum.photos/seed/doc-home-1/600/520" alt="Doctor 1 placeholder" width={600} height={520} loading="lazy" /></div>
-              <h3>Doctor 1</h3>
-              <p>Department Placeholder</p>
-              <span className="pill">Qualification Placeholder</span>
-            </article>
-            <article className="doctor-card" data-reveal>
-              <div className="doctor-photo"><img src="https://picsum.photos/seed/doc-home-2/600/520" alt="Doctor 2 placeholder" width={600} height={520} loading="lazy" /></div>
-              <h3>Doctor 2</h3>
-              <p>Department Placeholder</p>
-              <span className="pill">Qualification Placeholder</span>
+              <span className="pill">BDS</span>
+              <span className="pill">15+ Years Experience</span>
             </article>
           </div>
         </div>
@@ -207,10 +183,10 @@ export default function HomePage() {
           <div className="section-head" data-reveal>
             <span className="eyebrow">Testimonials</span>
             <div className="lang-block">
-              <h2 data-lang="en">Patient trust presented through a premium slider</h2>
-              <h2 data-lang="hi">पेशेंट भरोसा एक प्रीमियम स्लाइडर के जरिए दिखाया गया है</h2>
-              <p data-lang="en">These testimonials are placeholders crafted to support hospital-style trust building.</p>
-              <p data-lang="hi">ये टेस्टिमोनियल्स प्लेसहोल्डर हैं, जिन्हें हॉस्पिटल-स्टाइल ट्रस्ट बिल्डिंग के लिए तैयार किया गया है।</p>
+              <h2 data-lang="en">Patient Reviews</h2>
+              <h2 data-lang="hi">रोगी समीक्षाएँ</h2>
+              <p data-lang="en">Hear what our patients have to say about their experience with our care.</p>
+              <p data-lang="hi">हमारे रोगियों के हमारी देखभाल के बारे में क्या कहना है, उसे सुनें।</p>
             </div>
           </div>
           <TestimonialCarousel />
@@ -224,8 +200,8 @@ export default function HomePage() {
                 <span className="eyebrow" style={{ background: 'rgba(255,255,255,.14)', color: '#fff' }}>Appointment CTA</span>
                 <h2 data-lang="en" style={{ color: '#fff' }}>Book Appointment Now</h2>
                 <h2 data-lang="hi" style={{ color: '#fff' }}>अभी अपॉइंटमेंट बुक करें</h2>
-                <p data-lang="en">Use this full-width CTA to push direct appointment conversions through form, call, or WhatsApp integration later.</p>
-                <p data-lang="hi">इस फुल-विथ CTA का उपयोग आगे चलकर फॉर्म, कॉल या व्हाट्सऐप इंटीग्रेशन के जरिए अपॉइंटमेंट कन्वर्ज़न बढ़ाने के लिए किया जा सकता है।</p>
+                <p data-lang="en">Ready to schedule your appointment? Click below to book a consultation with one of our specialists.</p>
+                <p data-lang="hi">अपॉइंटमेंट निर्धारित करने के लिए तैयार हैं? नीचे क्लिक करके हमारे विशेषज्ञों के साथ एक संलेपन बुक करें।</p>
               </div>
               <div className="btn-group">
                 <Link className="btn btn-primary" href="/contact#appointment-block">Request Appointment</Link>
