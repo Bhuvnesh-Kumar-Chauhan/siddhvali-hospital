@@ -174,14 +174,14 @@ export default function HomePage() {
           </div>
           <div className="doctors-grid">
             <article className="doctor-card" data-reveal>
-              <div className="doctor-photo"><img src="https://picsum.photos/seed/puneet-home/600/520" alt="Dr Puneet Bansal placeholder" width={600} height={520} loading="lazy" /></div>
+              <div className="doctor-photo"><img src="dr-puneet-bansal.jpeg" alt="Dr Puneet Bansal placeholder" width={600} height={520} loading="lazy" /></div>
               <h3>Dr. Puneet Bansal</h3>
               <p>General Surgeon</p>
               <span className="pill">Qualification Placeholder</span>
               <span className="pill">Experience Placeholder</span>
             </article>
             <article className="doctor-card" data-reveal>
-              <div className="doctor-photo"><img src="https://picsum.photos/seed/shweta-home/600/520" alt="Dr Shweta Bansal placeholder" width={600} height={520} loading="lazy" /></div>
+              <div className="doctor-photo"><img src="dr-shweta-bansal.jpeg" alt="Dr Shweta Bansal placeholder" width={600} height={520} loading="lazy" /></div>
               <h3>Dr. Shweta Bansal</h3>
               <p>Dental Surgeon</p>
               <span className="pill">Qualification Placeholder</span>

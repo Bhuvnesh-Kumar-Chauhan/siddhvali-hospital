@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 const doctors = [
-  { name: 'Dr. Puneet Bansal', role: 'General Surgeon', img: 'https://picsum.photos/seed/docpage1/640/480', alt: 'Doctor placeholder 1' },
+  { name: 'Dr. Puneet Bansal', role: 'General Surgeon', img: '/dr-puneet-bansal.jpg', alt: 'Doctor placeholder 1' },
   { name: 'Dr. Shweta Bansal', role: 'Dental Surgeon', img: 'https://picsum.photos/seed/docpage2/640/480', alt: 'Doctor placeholder 2' },
   { name: 'Doctor 1', role: 'Department Placeholder', img: 'https://picsum.photos/seed/docpage3/640/480', alt: 'Doctor placeholder 3' },
   { name: 'Doctor 2', role: 'Department Placeholder', img: 'https://picsum.photos/seed/docpage4/640/480', alt: 'Doctor placeholder 4' },

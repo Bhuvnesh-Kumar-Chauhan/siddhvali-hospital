@@ -27,11 +27,11 @@ export default function ContactPage() {
             </article>
             <article className="contact-card">
               <h3>Phone Number</h3>
-              <p>+91-9837069941 (Placeholder)</p>
+              <p>+91-9837069941</p>
             </article>
             <article className="contact-card">
               <h3>Email</h3>
-              <p>info@siddhbalihospital.com (Placeholder)</p>
+              <p>info@siddhbalihospital.com</p>
             </article>
             <div className="map-placeholder">
               <span data-lang="en">Google Map Placeholder: add final hospital map embed here later.</span>
