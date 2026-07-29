@@ -2,10 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 const doctors = [
-  { name: 'Dr. Puneet Bansal', role: 'General Surgeon', img: '/dr-puneet-bansal.jpeg', alt: 'Dr. Puneet Bansal' },
-  { name: 'Dr. Shweta Bansal', role: 'Dental Surgeon', img: '/dr-shweta-bansal.jpeg', alt: 'Dr. Shweta Bansal' },
-  { name: 'Visiting Doctor', role: 'General Physician', img: 'https://picsum.photos/seed/docpage3/640/480', alt: 'Visiting Doctor' },
-  { name: 'Visiting Doctor', role: 'Gynecologist', img: 'https://picsum.photos/seed/docpage4/640/480', alt: 'Visiting Doctor' },
+  { name: 'Dr. Puneet Bansal', role: 'General Surgeon', img: '/dr-puneet-bansal.jpeg', alt: 'Dr. Puneet Bansal',qualification: 'MBBS, MS', experience: '+20 years', specialty: 'General Surgery' },
+  { name: 'Dr. Shweta Bansal', role: 'Dental Surgeon', img: '/dr-shweta-bansal.jpeg', alt: 'Dr. Shweta Bansal', qualification: 'BDS', experience: '8 years', specialty: 'Dental Surgery' },
+  { name: 'Visiting Doctor', role: 'General Physician', img: 'https://picsum.photos/seed/docpage3/640/480', alt: 'Visiting Doctor', qualification: 'MD', experience: '15 years', specialty: 'Internal Medicine' },
+  { name: 'Visiting Doctor', role: 'Gynecologist', img: 'https://picsum.photos/seed/docpage4/640/480', alt: 'Visiting Doctor', qualification: 'MD', experience: '12 years', specialty: 'Obstetrics and Gynecology' },
 ];
 
 export const metadata: Metadata = {
@@ -31,9 +31,9 @@ export default function DoctorsPage() {
               <div className="doctor-photo"><img src={doc.img} alt={doc.alt} width={640} height={480} loading="lazy" /></div>
               <h3>{doc.name}</h3>
               <p>{doc.role}</p>
-              <span className="pill">Qualification Placeholder</span>
-              <span className="pill">Experience Placeholder</span>
-              <span className="pill">Specialty Placeholder</span>
+              <span className="pill">{doc.qualification}</span>
+              <span className="pill">{doc.experience}</span>
+              <span className="pill">{doc.specialty}</span>
               <div className="btn-group" style={{ marginTop: 'var(--space-4)' }}>
                 <Link className="btn btn-primary" href="/contact#appointment-block">Book Appointment</Link>
               </div>
