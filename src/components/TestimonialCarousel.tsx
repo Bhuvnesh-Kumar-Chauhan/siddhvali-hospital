@@ -7,19 +7,19 @@ const testimonials = [
     stars: '★★★★★',
     en: '"The staff made the process reassuring and organized from consultation to follow-up."',
     hi: '"स्टाफ ने कंसल्टेशन से फॉलो-अप तक पूरी प्रक्रिया को भरोसेमंद और व्यवस्थित बनाया।"',
-    name: 'Placeholder Patient 01',
+    name: 'Himanshu Sharma',
   },
   {
     stars: '★★★★★',
     en: '"Emergency handling felt quick, calm and professionally managed."',
     hi: '"इमरजेंसी हैंडलिंग तेज़, शांत और प्रोफेशनल लगी।"',
-    name: 'Placeholder Patient 02',
+    name: 'Nagma Siddiqui',
   },
   {
     stars: '★★★★★',
     en: '"The specialists explained everything clearly and respectfully."',
     hi: '"स्पेशलिस्ट्स ने हर बात साफ और सम्मानपूर्वक समझाई।"',
-    name: 'Placeholder Patient 03',
+    name: 'Murnali Negi',
   },
 ];
 

@@ -181,7 +181,6 @@ export default function HomePage() {
       <section className="section soft-surface">
         <div className="container">
           <div className="section-head" data-reveal>
-            <span className="eyebrow">Testimonials</span>
             <div className="lang-block">
               <h2 data-lang="en">Patient Reviews</h2>
               <h2 data-lang="hi">रोगी समीक्षाएँ</h2>
