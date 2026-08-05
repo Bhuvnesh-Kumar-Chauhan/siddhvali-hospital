@@ -4,8 +4,8 @@ import Link from 'next/link';
 const doctors = [
   { name: 'Dr. Puneet Bansal', role: 'General Surgeon', img: '/dr-puneet-bansal.jpeg', alt: 'Dr. Puneet Bansal',qualification: 'MBBS, MS', experience: '+20 years', specialty: 'General Surgery' },
   { name: 'Dr. Shweta Bansal', role: 'Dental Surgeon', img: '/dr-shweta-bansal.jpeg', alt: 'Dr. Shweta Bansal', qualification: 'BDS', experience: '8 years', specialty: 'Dental Surgery' },
-  { name: 'Visiting Doctor', role: 'General Physician', img: 'https://picsum.photos/seed/docpage3/640/480', alt: 'Visiting Doctor', qualification: 'MD', experience: '15 years', specialty: 'Internal Medicine' },
-  { name: 'Visiting Doctor', role: 'Gynecologist', img: 'https://picsum.photos/seed/docpage4/640/480', alt: 'Visiting Doctor', qualification: 'MD', experience: '12 years', specialty: 'Obstetrics and Gynecology' },
+  { name: 'Visiting Doctor', role: 'General Physician', img: 'physician-doctor.jpg', alt: 'Visiting Doctor', qualification: 'MD', experience: '15 years', specialty: 'Internal Medicine' },
+  { name: 'Visiting Doctor', role: 'Gynecologist', img: 'gyne-doctor.webp', alt: 'Visiting Doctor', qualification: 'MD', experience: '12 years', specialty: 'Obstetrics and Gynecology' },
 ];
 
 export const metadata: Metadata = {
